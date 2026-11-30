@@ -84,13 +84,11 @@ pytest -q
 
 ## Models
 
-All three are on the approved list and served by Groq. Only one of them can see images.
+Model served by Groq. Only Gwen can see images i.e support Vision.
 
 | Model | Role | Why |
 | --- | --- | --- |
 | `qwen/qwen3.8-27b` | Reads every photo | The only approved model that accepts images |
-| `openai/gpt-oss-120b` | Backup: repairs a malformed answer into the schema | Text only. Never sees the photo, and is told to add no facts |
-| `openai/gpt-oss-20b` | Second backup for the same repair step | Used if 120b is unavailable |
 
 What happens when something goes wrong:
 
