@@ -1,0 +1,5 @@
+# One JSON object per line. Lines starting with # are ignored. Image paths are relative to this file.
+# These three rows show the format only; the image files are not included. Replace them with your own.
+{"id": "ex-001", "image": "images/ex-001.jpg", "make": "Toyota", "model": "Camry", "colour": "silver", "panels": ["rear_bumper"], "actions": {"rear_bumper": "repair_refinish"}, "final_repair_cost": 1180, "expected_lane": "FAST_TRACK", "tags": ["daylight", "sedan", "single_panel"]}
+{"id": "ex-002", "image": "images/ex-002.jpg", "make": "Ford", "model": "F-150", "colour": "white", "panels": ["front_bumper", "hood", "left_headlamp"], "actions": {"front_bumper": "replace_refinish", "hood": "replace_refinish", "left_headlamp": "replace_refinish"}, "final_repair_cost": 6420, "expected_lane": "PHYSICAL_INSPECTION", "tags": ["daylight", "pickup", "multi_panel"]}
+{"id": "ex-003", "image": "images/ex-003.jpg", "panels": [], "expected_lane": "RETAKE_PHOTO", "tags": ["night", "unusable"]}

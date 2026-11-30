@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/audit/
+eval/reports/*.json
+eval/reports/*.md
+eval/golden_set.jsonl
+eval/images/

@@ -1,0 +1,41 @@
+{
+  "version": "prototype-0.2",
+  "disclaimer": "Illustrative placeholder values written for this prototype. They are not sourced from CCC, Mitchell, Audatex or any carrier. Replace with the carrier's estimating platform before any number here is relied on.",
+  "regions": {
+    "default": {"body_rate": 62.0, "paint_rate": 62.0, "paint_materials_rate": 40.0}
+  },
+  "make_tiers": {
+    "economy": {"parts_multiplier": 0.85, "makes": ["kia", "hyundai", "nissan", "mitsubishi", "suzuki", "dacia", "fiat"]},
+    "mainstream": {"parts_multiplier": 1.0, "makes": ["toyota", "honda", "ford", "chevrolet", "volkswagen", "subaru", "mazda", "jeep", "dodge", "ram", "gmc", "buick", "chrysler", "skoda", "seat", "renault", "peugeot", "citroen", "opel", "vauxhall", "tata", "mahindra", "maruti suzuki"]},
+    "premium": {"parts_multiplier": 1.6, "makes": ["bmw", "mercedes-benz", "mercedes", "audi", "lexus", "volvo", "acura", "infiniti", "cadillac", "lincoln", "genesis", "tesla", "mini", "alfa romeo", "jaguar", "land rover"]},
+    "luxury": {"parts_multiplier": 2.4, "makes": ["porsche", "maserati", "bentley", "rolls-royce", "ferrari", "lamborghini", "aston martin", "mclaren", "rivian", "lucid"]}
+  },
+  "unknown_make_tier": "mainstream",
+  "calibration_allowance": 450.0,
+  "panels": {
+    "front_bumper":       {"part": 520, "repair_hrs": 3.5, "replace_hrs": 2.5, "paint_hrs": 3.2},
+    "rear_bumper":        {"part": 485, "repair_hrs": 3.0, "replace_hrs": 2.2, "paint_hrs": 3.0},
+    "hood":               {"part": 680, "repair_hrs": 4.0, "replace_hrs": 2.0, "paint_hrs": 3.8},
+    "trunk_lid":          {"part": 610, "repair_hrs": 3.5, "replace_hrs": 2.2, "paint_hrs": 3.2},
+    "roof":               {"part": 950, "repair_hrs": 6.0, "replace_hrs": 14.0, "paint_hrs": 4.5},
+    "grille":             {"part": 310, "repair_hrs": 0.0, "replace_hrs": 0.8, "paint_hrs": 0.0},
+    "front_left_fender":  {"part": 340, "repair_hrs": 3.5, "replace_hrs": 2.8, "paint_hrs": 2.6},
+    "front_right_fender": {"part": 340, "repair_hrs": 3.5, "replace_hrs": 2.8, "paint_hrs": 2.6},
+    "rear_left_quarter":  {"part": 890, "repair_hrs": 6.5, "replace_hrs": 11.0, "paint_hrs": 4.0},
+    "rear_right_quarter": {"part": 890, "repair_hrs": 6.5, "replace_hrs": 11.0, "paint_hrs": 4.0},
+    "front_left_door":    {"part": 740, "repair_hrs": 4.5, "replace_hrs": 3.5, "paint_hrs": 3.0},
+    "front_right_door":   {"part": 740, "repair_hrs": 4.5, "replace_hrs": 3.5, "paint_hrs": 3.0},
+    "rear_left_door":     {"part": 710, "repair_hrs": 4.0, "replace_hrs": 3.2, "paint_hrs": 2.8},
+    "rear_right_door":    {"part": 710, "repair_hrs": 4.0, "replace_hrs": 3.2, "paint_hrs": 2.8},
+    "left_mirror":        {"part": 280, "repair_hrs": 0.0, "replace_hrs": 0.6, "paint_hrs": 0.8},
+    "right_mirror":       {"part": 280, "repair_hrs": 0.0, "replace_hrs": 0.6, "paint_hrs": 0.8},
+    "left_headlamp":      {"part": 650, "repair_hrs": 0.0, "replace_hrs": 1.2, "paint_hrs": 0.0},
+    "right_headlamp":     {"part": 650, "repair_hrs": 0.0, "replace_hrs": 1.2, "paint_hrs": 0.0},
+    "left_taillamp":      {"part": 320, "repair_hrs": 0.0, "replace_hrs": 0.8, "paint_hrs": 0.0},
+    "right_taillamp":     {"part": 320, "repair_hrs": 0.0, "replace_hrs": 0.8, "paint_hrs": 0.0},
+    "windshield":         {"part": 450, "repair_hrs": 0.0, "replace_hrs": 2.5, "paint_hrs": 0.0},
+    "rear_glass":         {"part": 380, "repair_hrs": 0.0, "replace_hrs": 2.0, "paint_hrs": 0.0},
+    "side_glass":         {"part": 220, "repair_hrs": 0.0, "replace_hrs": 1.2, "paint_hrs": 0.0},
+    "wheel_tire":         {"part": 380, "repair_hrs": 1.5, "replace_hrs": 0.8, "paint_hrs": 0.0}
+  }
+}

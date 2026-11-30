@@ -1,0 +1,24 @@
+# The API key comes from .env (copy .env.example). No key is stored in this file.
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: claimvision-backend
+    env_file: .env
+    volumes:
+      - ./data/audit:/srv/data/audit
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: claimvision-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
